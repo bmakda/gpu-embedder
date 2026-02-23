@@ -1,0 +1,19 @@
+# --- Core Dependencies ---
+boto3==1.34.* # AWS S3 connectivity
+botocore==1.34.* # Low-level AWS configurations
+python-dotenv==1.0.1   # Environment variable management
+tqdm==4.66.* # Progress bar with logging support
+
+# --- Database Clients ---
+pymongo==4.6.* # MongoDB driver
+qdrant-client==1.7.* # Vector database client
+
+# --- Machine Learning & Vision ---
+torch>=2.0.0           # PyTorch (Recommend 2.0+ for autocast support)
+torchvision            # Image transformations
+transformers==4.37.* # HuggingFace Models (DINOv2)
+Pillow==10.2.* # Image processing (PIL)
+numpy<2.0.0            # Core math (Pinned to avoid compatibility issues with older torch)
+
+# --- Performance ---
+accelerate             # Helps with model loading and device placement
